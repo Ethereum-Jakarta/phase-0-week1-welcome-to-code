@@ -33,6 +33,9 @@ let nama = "Eth", peran = "Ksatria";
 if(nama == "") {
     console.log("Nama wajib diisi")
 }
+if(peran == "") {
+    console.log("Pilih Peranmu untuk memulai game")
+}
 else if(peran == "Ksatria") {
     console.log(`halo Ksatria ${nama} , kamu dapat menyerang dengan senjatamu!`)
 }
