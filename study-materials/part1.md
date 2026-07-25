@@ -32,7 +32,7 @@ Git itu adalah sistem kontrol versi (version control system) yang sangat populer
 Seperti halnya Google Docs yang menyimpan riwayat editan dokumen, Git menyimpan setiap perubahan yang kalian buat pada kode. Ini memungkinkan kalian untuk kembali ke versi     sebelumnya jika ada kesalahan.
 
 ### Berkolaborasi dengan tim
-Git memungkinkan beberapa programmer bekerja pada proyek yang sama tanpa mengganggu pekerjaan satu sama lain. Setiap orang bisa membuat "cabang" (branch) sendiri untuk         mengerjakan fitur baru.
+Git memungkinkan beberapa programmer bekerja pada proyek yang sama tanpa mengganggu pekerjaan satu sama lain. Setiap orang bisa membuat "cabang" (branch) sendiri untuk mengerjakan fitur baru.
 
 ### Mencadangkan kode
 Kode kalian akan aman tersimpan di repositori Git (biasanya di platform seperti GitHub atau GitLab), sehingga tidak akan hilang meski komputer Kalian rusak.
