@@ -33,6 +33,7 @@ let nama = "", peran = "";
 
 //code disini gunakan console.log untuk outputnya
 
+
 ```
 
 ## Soal 2
